@@ -1,0 +1,12 @@
+JCommunique has a very easy to use API.  The general breakdown is as follows:
+
+A Notification is a notification that appears on the Desktop.  This class is extendable, but to create custom Notifications it is more desirable to extends WindowNotification or IconNotification.  More information on this is available on the wiki section for creating custom Notifications.  As-is, there are two concrete types of Notifications: IconNotification and SimpleTextNotification.  There are plans to create more built-in Notification types.
+
+A NotificationFactory builds Notifications using the theme package provided.  This class should not be extended, but it is possible to add more NotificationBuilders if custom Notifications are added.  The NotificationFactory comes with a number of methods for making the default Notifications.
+
+A NotificationManager manages Notifications built by the NotificationFactory.  The jobs of the NotificationManager include handling fading, popup location, and movement.  It is possible to create your own manager by extending NotificationManager.
+
+JCommunique also offers the following:
+IconUtils for reading and scaling icons from files
+Easy auto-adjustment based on platform
+*There are plans to offer system-specific notifications in the future
