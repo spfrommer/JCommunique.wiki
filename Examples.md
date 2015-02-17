@@ -1,27 +1,14 @@
-Here are some examples explaining how to use JCommunique.  Note that these are also in the demo package in the source.
+Here are some examples explaining how to use JCommunique.  Note that these are abbreviated versions of the code in the demo package.
 
-    // this will make the Notifications match the limits of the platform
-    // this will mean no fading on unix machines (since it doesn't look too good)
-    Platform.instance().setAdjustForPlatform(true);
+```
+// makes a factory with the built-in clean theme
+NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
+// a normal manager that just pops up the notification
+NotificationManager plain = new SimpleManager(Location.NORTHEAST);
 
-    // makes a factory with the built-in clean theme
-    NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
-    // a normal manager that just pops up the notification
-    NotificationManager plain = new SimpleManager(Location.NORTHEAST);
-    // a fade manager that will make the window fade in and out over a two second period
-    SimpleManager fade = new SimpleManager(Location.NORTHWEST);
-    fade.setFadeEnabled(true);
-    fade.setFadeTime(Time.seconds(1));
-
-    // adds a text notification to the first manager
-    SimpleTextNotification notification = factory.buildTextNotification("This is a title", "This is subtext");
-    notification.setCloseOnClick(true);
-    // the notification will stay there forever until you click it to exit
-    plain.addNotification(notification, Time.infinite());
-
-    Thread.sleep(2000);
-    // adds an icon notification that should fade in - note that results may vary depending on the platform
-    IconNotification icon = factory.buildIconNotification("This is a really really really long title", "This is a subtitle",
-    IconUtils.createIcon("/com/demo/exclamation.png", 50, 50));
-    // the notification will automatically fade out after five seconds
-    fade.addNotification(icon, Time.seconds(5));
+// creates a text notification
+SimpleTextNotification notification = factory.buildTextNotification("This is a title", "This is subtext");
+notification.setCloseOnClick(true);
+// the notification will disappear after 2 seconds, or after you click it 
+plain.addNotification(notification, Time.seconds(2));
+```
