@@ -1,6 +1,6 @@
 Here are some examples explaining how to use JCommunique.  Note that these are abbreviated versions of the code in the demo package.
 
-##SimpleManager demo
+##SimpleManager example
 ```java
 // makes a factory with the built-in clean theme
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
@@ -16,7 +16,7 @@ notification.setCloseOnClick(true);
 plain.addNotification(notification, Time.seconds(2));
 ```
 
-##QueueManager demo
+##QueueManager example
 ```java
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
 QueueManager manager = new QueueManager(Location.NORTHWEST);
@@ -30,4 +30,60 @@ IconUtils.createIcon("/com/demo/exclamation.png", 50, 50));
 	// one second delay between creations
 	Thread.sleep(1000);
 }
+```
+##Custom Notification example
+####The CustomNotification class
+```java
+public class CustomNotification extends BorderLayoutNotification {
+	private JLabel m_label;
+
+	public CustomNotification() {
+		m_label = new JLabel();
+		this.addComponent(m_label, BorderLayout.CENTER);
+	}
+
+	/**
+	 * This will set the text font to that of the title font.
+	 * 
+	 * @param theme
+	 */
+	public void setTextTeme(TextTheme theme) {
+		m_label.setFont(theme.title);
+	}
+
+	public String getText() {
+		return m_label.getText();
+	}
+
+	public void setText(String text) {
+		m_label.setText(text);
+	}
+
+	public static class CustomBuilder implements NotificationBuilder {
+		@Override
+		public Notification buildNotification(ThemePackage pack, Object[] args) {
+			CustomNotification notification = new CustomNotification();
+			// handled by WindowNotification
+			notification.setWindowTheme(pack.windowTheme);
+			// handled by us
+			notification.setTextTeme(pack.textTheme);
+			if (args.length > 0) {
+				notification.setText((String) args[0]);
+			} else {
+				notification.setText("No text supplied");
+			}
+			return notification;
+		}
+	}
+}
+```
+####The building code
+```java
+// register the custom builder with the factory
+NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
+factory.addBuilder("custom", new CustomNotification.CustomBuilder());
+
+// add the Notification
+NotificationManager manager = new SimpleManager();
+manager.addNotification(factory.build("custom", "this is test text"), Time.seconds(5));
 ```
