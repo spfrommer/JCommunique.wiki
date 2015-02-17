@@ -9,7 +9,8 @@ NotificationManager plain = new SimpleManager(Location.NORTHEAST);
 // plain.setFadeEnabled(true);  this is a feature under testing - it doesn't look good across all platforms
 
 // creates a text notification
-SimpleTextNotification notification = factory.buildTextNotification("This is a title", "This is subtext");
+SimpleTextNotification notification = factory.buildTextNotification("This is a title",
+"This is subtext");
 notification.setCloseOnClick(true);
 // the notification will disappear after 2 seconds, or after you click it 
 plain.addNotification(notification, Time.seconds(2));
