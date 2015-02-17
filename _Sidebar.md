@@ -2,6 +2,6 @@
 
 How to Use
 
-1 [API Explanation](https://github.com/spfrommer/JCommunique/wiki/API-Explanation)
+1. [API Explanation](https://github.com/spfrommer/JCommunique/wiki/API-Explanation)
 
-1 Examples
+2. Examples
