@@ -1,6 +1,6 @@
 Here are some examples explaining how to use JCommunique.  Note that these are abbreviated versions of the code in the demo package.
 
-```
+```java
 // makes a factory with the built-in clean theme
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
 // a normal manager that just pops up the notification
