@@ -21,7 +21,8 @@ NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanL
 QueueManager manager = new QueueManager(Location.NORTHWEST);
 
 for (int i = 0; i < 5; i++) {
-	IconNotification note = factory.buildIconNotification("Test", "Subtest", IconUtils.createIcon("/com/demo/exclamation.png", 50, 50));
+	IconNotification note = factory.buildIconNotification("Test", "Subtest", 
+IconUtils.createIcon("/com/demo/exclamation.png", 50, 50));
 	note.setCloseOnClick(true);
 	// make it show in the queue for five seconds
 	manager.addNotification(note, Time.seconds(5));
