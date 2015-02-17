@@ -1,0 +1,5 @@
+JCommunique provides support for custom Notifications.  The simplest way to make your own Notification is to extend WindowNotification or ComponentNotification.  Both of these use Java Swing.
+
+To extend WindowNotification, it is required to handle setting of the WindowTheme.  This means that for every Component that is added to your custom Notification, you must setBackground() and setForeground() with the corresponding variables in the WindowTheme.  Notifications that extend WindowNotification should manage a JPanel that they supply to their parent WindowNotification with setPanel(panel) (probably in the constructor).
+
+If you extend ComponentNotification, this is already done for you.  The layout chosen is BorderLayout.  You can add and remove Components from the ComponentNotification using addComponent() and removeComponent().  In addition, all Components that are added have their theme set automatically, even the child components of added containers (e.g., a JButton within a JPanel).
