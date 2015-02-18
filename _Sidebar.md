@@ -8,4 +8,6 @@ How to Use
 
 3. [Custom Notifications](https://github.com/spfrommer/JCommunique/wiki/Custom-Notifications)
 
-4. [Examples](https://github.com/spfrommer/JCommunique/wiki/Examples)
+4. [Custom Managers](https://github.com/spfrommer/JCommunique/wiki/Custom-Managers)
+
+5. [Examples](https://github.com/spfrommer/JCommunique/wiki/Examples)
