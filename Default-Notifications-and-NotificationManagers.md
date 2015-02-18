@@ -1,0 +1,10 @@
+JCommunique offers several Notifications and NotificationManagers.  If you're not sure what these are, take a look at the API Explanation section.  Of course, you can always create your own Notifications and NotificationManagers.
+
+##Notifications
+* TextNotification - displays a title and a subtitle with themed Fonts
+* IconNotification - same as TextNotification, but with an additional method for setting the ImageIcon
+* AcceptNotification - allows for user feedback
+
+##NotificationManagers
+* SimpleManager - shows Notifications in one location with optional fading
+* QueueManager - scrolls Notifications with optional fading
