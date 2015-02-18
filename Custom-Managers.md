@@ -1,0 +1,3 @@
+If the defaults aren't cutting it, you can make your own manager.  Look at the SimpleManager/QueueManager for an example.
+
+By extending NotificationManager, you get two methods, notificationAdded(Notification, Time) and notificationRemoved(Notification).  If you need to get a List of all the Notifications in the Manager, you can call getNotifications().  Everything else is really up to you.  Try to obey things like Notification opacity, theme, etc.
