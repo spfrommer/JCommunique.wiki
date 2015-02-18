@@ -16,6 +16,10 @@ notification.setCloseOnClick(true);
 plain.addNotification(notification, Time.seconds(2));
 ```
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=deCt-Wbkw10
+" target="_blank"><img src="http://img.youtube.com/vi/deCt-Wbkw10/0.jpg" 
+alt="JCommunique Java Desktop Notification Library SimpleManager" width="240" height="180" border="10" /></a>
+
 ##QueueManager example
 ```java
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
@@ -31,6 +35,11 @@ IconUtils.createIcon("/com/demo/exclamation.png", 50, 50));
 	Thread.sleep(1000);
 }
 ```
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=KS2q1dGb-9s
+" target="_blank"><img src="http://img.youtube.com/vi/KS2q1dGb-9s/0.jpg" 
+alt="JCommunique Java Desktop Notification Library QueueManager" width="240" height="180" border="10" /></a>
+
 ##Custom Notification example
 ####The CustomNotification class
 ```java
