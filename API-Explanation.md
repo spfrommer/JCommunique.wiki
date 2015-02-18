@@ -1,4 +1,4 @@
-JCommunique has a very easy to use API.  The general breakdown is as follows:
+JCommunique has a very easy to use API.  Detailed javadocs are available in the JCommunique jar.  The general breakdown is as follows:
 
 ##Notification
 A Notification is a notification that appears on the Desktop.  This class is extendable, but to create custom Notifications it is more desirable to extends WindowNotification or IconNotification.  More information on this is available on the wiki section for creating custom Notifications.  As-is, there are two concrete types of Notifications: IconNotification and TextNotification.  There are plans to create more built-in Notification types.
