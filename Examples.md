@@ -41,7 +41,7 @@ IconUtils.createIcon("/com/demo/exclamation.png", 50, 50));
 alt="JCommunique Java Desktop Notification Library QueueManager" width="240" height="180" border="10" /></a>
 
 ##Custom Notification example
-####The CustomNotification class
+####An example of what a custom Notification might look like
 ```java
 public class CustomNotification extends BorderLayoutNotification {
 	private JLabel m_label;
