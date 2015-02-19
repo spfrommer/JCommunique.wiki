@@ -6,4 +6,4 @@ To extend WindowNotification, you should supply a JPanel to the parent WindowNot
 Extending BorderLayoutNotification will simplify everything by managing a JPanel with a BorderLayout for you; all you have to call is addComponent(component) and removeComponent(component).
 
 ##Modifying the factory
-Now, to build the new Notification, you will have to register the Notification with the NotificationFactory.  For this, you will have to supply a String identifier and the corresponding NotificationBuilder, which you must implement.  Later, you can build a Notification using factory.build("name of new notification", "arg1", 123).  See the examples for more information.
+Now, to build the new Notification, you will have to register the Notification with the NotificationFactory.  For this, you will have to supply a Class identifier and the NotificationBuilder with the corresponding generic Notification, which you must implement (factory.addBuilder(NewNotification.class, new NewNotification.CustomBuilder())).  Later, you can build a Notification using factory.build(NewNotification.class, "arg1", 123).  See the examples for more information.
