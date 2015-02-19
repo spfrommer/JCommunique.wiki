@@ -112,9 +112,9 @@ public class CustomNotification extends BorderLayoutNotification {
 		}
 	}
 
-	public static class CustomBuilder implements NotificationBuilder {
+	public static class CustomBuilder implements NotificationBuilder<CustomNotification> {
 		@Override
-		public Notification buildNotification(ThemePackage pack, Object[] args) {
+		public CustomNotification buildNotification(ThemePackage pack, Object[] args) {
 			CustomNotification notification = new CustomNotification();
 			// handled by WindowNotification
 			notification.setWindowTheme(pack.windowTheme);
@@ -134,9 +134,9 @@ public class CustomNotification extends BorderLayoutNotification {
 ```java
 // register the custom builder with the factory
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
-factory.addBuilder("custom", new CustomNotification.CustomBuilder());
+factory.addBuilder(CustomNotification.class, new CustomNotification.CustomBuilder());
 
 // add the Notification
 NotificationManager manager = new SimpleManager();
-manager.addNotification(factory.build("custom", "this is test text"), Time.seconds(5));
+manager.addNotification(factory.build(CustomNotification.class, "this is test text"), Time.seconds(5));
 ```
