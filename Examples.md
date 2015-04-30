@@ -40,6 +40,22 @@ IconUtils.createIcon("/com/demo/exclamation.png", 50, 50));
 " target="_blank"><img src="http://img.youtube.com/vi/KS2q1dGb-9s/0.jpg" 
 alt="JCommunique Java Desktop Notification Library QueueManager" width="240" height="180" border="10" /></a>
 
+##SlideManager example
+```java
+// makes a factory with the clean theme
+NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
+// adds a new manager which displays Notifications at the bottom right of the screen
+SlideManager manager = new SlideManager(Location.SOUTHEAST);
+
+// adds a notification that appears southeast and slides in the default direction, north
+manager.addNotification(factory.buildTextNotification("This is sliding north", "Appeared southeast"), Time.infinite());
+
+manager.setSlideDirection(SlideDirection.WEST);
+// adds a notification that appears southeast and slides west
+manager.addNotification(factory.buildTextNotification("This is sliding west", "Appeared southeast"), Time.infinite());
+// these two notifications should finish in the same end position
+```
+
 ##Custom Notification example
 ####An example of what a custom Notification might look like
 ```java
