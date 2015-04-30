@@ -8,4 +8,4 @@ JCommunique offers several Notifications and NotificationManagers.  If you're no
 ##NotificationManagers
 * SimpleManager - shows Notifications in one location with optional fading
 * QueueManager - scrolls Notifications with optional fading
-* SlideManager - slides Notifications in to their standard locations from the side of the screen
+* SlideManager - slides Notifications to their standard locations from the side of the screen
