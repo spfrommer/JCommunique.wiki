@@ -16,4 +16,4 @@ JCommunique also offers the following:
 
 2. Easy auto-adjustment based on platform
 
-3. *There are plans to offer system-specific notifications in the future
+3. There are plans to offer system-specific notifications in the future
