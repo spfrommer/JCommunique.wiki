@@ -56,6 +56,28 @@ manager.addNotification(factory.buildTextNotification("This is sliding west", "A
 // these two notifications should finish in the same end position
 ```
 
+##SequenceManager example
+```java
+// makes a factory with the built-in clean light theme
+NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
+SequenceManager sequence = new SequenceManager();
+// makes the notifications fade in and out
+sequence.setFadeEnabled(true);
+
+// builds the various test Notifications
+Notification note = factory.buildTextNotification("Test", "test");
+WindowNotification note2 = factory.buildIconNotification("You must click this!", "To make it go away.",
+				IconUtils.createIcon("/com/demo/exclamation.png", 50, 50));
+note2.setCloseOnClick(true);
+Notification note3 = factory.buildAcceptNotification("Test3", "test3");
+
+// adds the Notifications in the order that they should be shown in
+// the next Notification will not appear until the previous has become hidden
+sequence.addNotification(note, Time.seconds(3));
+sequence.addNotification(note2, Time.infinite());
+sequence.addNotification(note3, Time.seconds(3));
+```
+
 ##Custom Notification example
 ####An example of what a custom Notification might look like
 ```java
