@@ -14,6 +14,4 @@ JCommunique also offers the following:
 
 1. IconUtils for reading and scaling icons from files
 
-2. Easy auto-adjustment based on platform
-
-3. There are plans to offer system-specific notifications in the future
+2. Easy automatic Notification adjustment based on platform
