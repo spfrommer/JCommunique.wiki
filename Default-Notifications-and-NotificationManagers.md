@@ -3,7 +3,8 @@ JCommunique offers several Notifications and NotificationManagers.  If you're no
 ##Notifications
 * TextNotification - displays a title and a subtitle with themed Fonts
 * IconNotification - same as TextNotification, but with an additional method for setting the ImageIcon
-* AcceptNotification - allows for user feedback
+* AcceptNotification - allows for user feedback via accept and decline buttons
+* ProgressNotification - shows a progress bar to the user
 
 ##NotificationManagers
 * SimpleManager - shows Notifications in one location with optional fading
