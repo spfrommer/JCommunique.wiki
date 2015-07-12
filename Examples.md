@@ -178,3 +178,5 @@ factory.addBuilder(CustomNotification.class, new CustomNotification.CustomBuilde
 NotificationManager manager = new SimpleManager();
 manager.addNotification(factory.build(CustomNotification.class, "this is test text"), Time.seconds(5));
 ```
+
+ATTENTION: Some of these examples might become inadvertently broken as I make changes to the library. Please download the latest version of JCommunique and look at the demos if this is the case. Feel free to open an issue describing the problem as well.
