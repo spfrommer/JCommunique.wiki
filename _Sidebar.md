@@ -2,7 +2,7 @@
 
 How to Use
 
-1. [API Structure](https://github.com/spfrommer/JCommunique/wiki/API-Explanation)
+1. [API Structure](https://github.com/spfrommer/JCommunique/wiki/API-Structure)
 
 2. [Default Notifications and NotificationManagers](https://github.com/spfrommer/JCommunique/wiki/Default-Notifications-and-NotificationManagers)
 
