@@ -1,6 +1,6 @@
 Here are some examples explaining how to use JCommunique.  Note that these are abbreviated versions of the code in the demo package.
 
-##SimpleManager example
+## SimpleManager example
 ```java
 // makes a factory with the built-in clean theme
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
@@ -20,7 +20,7 @@ plain.addNotification(notification, Time.seconds(2));
 " target="_blank"><img src="http://img.youtube.com/vi/deCt-Wbkw10/0.jpg" 
 alt="JCommunique Java Desktop Notification Library SimpleManager" width="240" height="180" border="10" /></a>
 
-##QueueManager example
+## QueueManager example
 ```java
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
 QueueManager manager = new QueueManager(Location.NORTHWEST);
@@ -40,7 +40,7 @@ IconUtils.createIcon("/com/demo/exclamation.png", 50, 50));
 " target="_blank"><img src="http://img.youtube.com/vi/KS2q1dGb-9s/0.jpg" 
 alt="JCommunique Java Desktop Notification Library QueueManager" width="240" height="180" border="10" /></a>
 
-##SlideManager example
+## SlideManager example
 ```java
 // makes a factory with the clean theme
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
@@ -56,7 +56,7 @@ manager.addNotification(factory.buildTextNotification("This is sliding west", "A
 // these two notifications should finish in the same end position
 ```
 
-##SequenceManager example
+## SequenceManager example
 ```java
 // makes a factory with the built-in clean light theme
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
@@ -78,8 +78,8 @@ sequence.addNotification(note2, Time.infinite());
 sequence.addNotification(note3, Time.seconds(3));
 ```
 
-##Custom Notification example
-####An example of what a custom Notification might look like
+## Custom Notification example
+#### An example of what a custom Notification might look like
 ```java
 public class CustomNotification extends BorderLayoutNotification {
 	private JLabel m_label;
@@ -168,7 +168,7 @@ public class CustomNotification extends BorderLayoutNotification {
 	}
 }
 ```
-####The building code
+#### The building code
 ```java
 // register the custom builder with the factory
 NotificationFactory factory = new NotificationFactory(ThemePackagePresets.cleanLight());
